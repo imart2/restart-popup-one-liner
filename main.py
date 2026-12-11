@@ -14,6 +14,7 @@ def validate(line: str) -> str:
     assert 1 <= len(line) <= 199, "entry must be 1-199 characters"
     assert "\n" not in line, "entry must be exactly one line"
     assert line.strip(), "entry must not be only white space"
+    assert line == line.strip(), "entry must not pad the popup with spaces"
     return line
 
 
